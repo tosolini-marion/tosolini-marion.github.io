@@ -6,43 +6,37 @@ author_profile: true
 redirect_from:
   - /resume
 ---
-**Communications at the national congress of the French Sociology Association (AFS), Toulouse, 2025.**
+
+**Annual conference of the European Association for Evolutionary Political Economy (EAEPE), Lausanne 2026.**
+
+**Annual congress of The Society for the Advancement of Socio-Economics, Bordeaux 2026.**
 
 
-**Communications at the national congress of the French Political Economy Association (AFEP), Bordeaux, 2025.**
+**Annual congress of the French political economy association (AFEP), Saint-Brieuc 2026.**
+
+**Participation in the summer school ’Finance and Democracy’ organized by the Berkeley Program on Finance & Democracy and the the Rhodes Center for International Economics and Finance at Brown University LSE, London 2026**
+
+**Workshop on Michel Aglietta, Paris 2026.**
+
+**Annual conference of the European Association for Evolutionary Political Economy (EAEPE), Athens 2025.**
+
+**National congress of the French Sociology Association (AFS), Toulouse, 2025.**
+
+**National congress of the French Political Economy Association (AFEP), Bordeaux, 2025.**
+
+**Alcide de Gasperi Research Centre Seminar, European University Institut, Florence, Italy, 2025.**
 
 
-
-**Communication at the French Doctoral days of socio-economic studies, École des Mines, Paris, 2024.**
-
-Session Managing the Economy
+**French Doctoral days of socio-economic studies, École des Mines, Paris, 2024.**
 
 
-Title: The Borrowing Policy of the ECSC: Supranational Debt, European integration and the Financialisation of the economy
+**National congress of the French political science association, Science Po, Grenoble, 2024.**
 
 
-This communication focused on the implementation of the European Coal and Steel Community borrowing policy.
+**Workshop Regulation, State and Capitalism, University of Lille, 2024.**
 
 
-**Communication at the national congress of the French political science association, Science Po, Grenoble, 2024.**
-
-Session Industrial Policies and the role of State
+**Alcide de Gasperi Research Centre Seminar, European University Institut, Florence, Italy, 2024.**
 
 
-Title: Financing Industries on a Community Scale: the ECSC’s Borrowing Policy
-
-
-**Communication at the workshop Regulation, State and Capitalism, University of Lille, 2024.**
-
-
-Title: European Institutitions and Financial Markets: the Borrowing Policy of the European Commission (1970-1980)
-
-
-**Communication at the Alcide de Gasperi Research Centre Seminar, European University Institut, Florence, Italy, 2024.**
-
-Title: The European borrowing policy before the euro area : a comparison between the ECSC and the EEC
-
-
-**Communication at the ITI MAKErS summer school, Strasbourg, 2023.**
-
-Title: The Use of Archives in an Institutionnalist Perspective : The Case of the European Borrowing Policy of the European Coal and Steel Community
+**ITI MAKErS summer school, Strasbourg, 2023.**
